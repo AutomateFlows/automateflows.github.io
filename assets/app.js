@@ -1,0 +1,264 @@
+/* AutomateFlows — Lightweight Interactive Controls */
+(function () {
+  // 1. Theme Toggle
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeToggle');
+  const applyTheme = (theme) => {
+    root.setAttribute('data-theme', theme);
+    root.style.colorScheme = theme;
+    try {
+      localStorage.setItem('af-theme', theme);
+    } catch (e) {}
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+      themeBtn.textContent = theme === 'dark' ? '☀' : '☾';
+    }
+  };
+
+  const currentTheme = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  applyTheme(currentTheme);
+
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+    });
+  }
+
+  // 2. Mobile Navigation Toggle
+  const burger = document.getElementById('navBurger');
+  const navLinks = document.getElementById('navLinks');
+  if (burger && navLinks) {
+    burger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('mobile-open');
+      burger.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('mobile-open');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // 3. Hero Video (stays muted in background)
+
+  // 4. Interactive Scope Builder
+  const scopeButtons = document.querySelectorAll('.scope-option');
+  const scopeTitle = document.getElementById('scopeTitle');
+  const scopeDesc = document.getElementById('scopeDesc');
+  const scopeList = document.getElementById('scopeDeliverables');
+  const scopeTimeline = document.getElementById('scopeTimeline');
+  const scopeHiddenInput = document.getElementById('selectedServicesInput');
+
+  const catalog = {
+    development: {
+      label: 'Digital Development',
+      deliverables: [
+        'Web Development & E-commerce Development',
+        'Application & Custom Software Development',
+        'Performance, SEO & SSL deployment',
+      ],
+      weeks: [2, 4],
+    },
+    creative: {
+      label: 'Creative Studio',
+      deliverables: [
+        'Graphic & Brand Design',
+        'Video Editing & Motion Graphics',
+        '3D Animation & VFX',
+      ],
+      weeks: [1, 3],
+    },
+    automation: {
+      label: 'Business Automation',
+      deliverables: [
+        'CRM Development & Integration',
+        'Workflow Automation',
+        'Business Process Automation',
+      ],
+      weeks: [1, 2],
+    },
+  };
+
+  const updateScope = () => {
+    const active = Array.from(scopeButtons)
+      .filter((btn) => btn.getAttribute('aria-pressed') === 'true')
+      .map((btn) => btn.dataset.service);
+
+    if (active.length === 0) {
+      scopeTitle.textContent = 'Select at least one pillar';
+      scopeDesc.textContent = 'Pick any combination of our three core services to see your tailored build plan.';
+      scopeList.innerHTML = '<li>Choose Digital Development, Creative Studio, or Automation & CRM</li>';
+      scopeTimeline.textContent = 'Timeline: Custom';
+      if (scopeHiddenInput) scopeHiddenInput.value = '';
+      return;
+    }
+
+    const names = active.map((k) => catalog[k].label);
+    const minW = active.reduce((sum, k) => sum + catalog[k].weeks[0], 0);
+    const maxW = active.reduce((sum, k) => sum + catalog[k].weeks[1], 0);
+
+    scopeTitle.textContent =
+      active.length === 3
+        ? 'Full-Stack Studio Package'
+        : active.length === 2
+        ? 'Dual-Pillar Growth Build'
+        : catalog[active[0]].label;
+
+    scopeDesc.textContent = `${active.length} of 3 core pillars selected, built as one connected system.`;
+    scopeList.innerHTML = active
+      .flatMap((k) => catalog[k].deliverables.slice(0, active.length === 1 ? 3 : 2))
+      .map((item) => `<li>${item}</li>`)
+      .join('');
+    scopeTimeline.textContent = `Estimated delivery: ${minW}–${maxW} weeks`;
+    if (scopeHiddenInput) scopeHiddenInput.value = names.join(' + ');
+  };
+
+  scopeButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      updateScope();
+    });
+  });
+
+  updateScope();
+
+  // 5. FAQ Accordion
+  document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const item = trigger.closest('.faq-item');
+      const isOpen = item.classList.toggle('open');
+      trigger.setAttribute('aria-expanded', String(isOpen));
+      const icon = trigger.querySelector('.faq-icon');
+      if (icon) icon.textContent = isOpen ? '−' : '+';
+    });
+  });
+
+  // 6. Booking Form Submission with Required Fields & Real Domain Verification
+  const bookForm = document.getElementById('bookForm');
+  const formStatus = document.getElementById('formStatus');
+  const submitBtn = document.getElementById('bookSubmitBtn');
+
+  const disposableDomains = new Set([
+    'mailinator.com',
+    'tempmail.com',
+    'guerrillamail.com',
+    '10minutemail.com',
+    'yopmail.com',
+    'trashmail.com',
+    'sharklasers.com',
+    'example.com',
+    'test.com',
+  ]);
+
+  const setStatus = (msg, isError = false) => {
+    if (!formStatus) return;
+    formStatus.classList.toggle('is-error', isError);
+    formStatus.innerHTML = msg;
+  };
+
+  const verifyDomainExists = async (domain) => {
+    try {
+      const mxRes = await fetch(
+        `https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=MX`
+      );
+      if (mxRes.ok) {
+        const mxData = await mxRes.json();
+        if (mxData.Status === 0 && Array.isArray(mxData.Answer) && mxData.Answer.length > 0) {
+          return true;
+        }
+        if (mxData.Status === 3) {
+          // NXDOMAIN: domain does not exist
+          return false;
+        }
+      }
+      const aRes = await fetch(
+        `https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=A`
+      );
+      if (aRes.ok) {
+        const aData = await aRes.json();
+        return aData.Status === 0 && Array.isArray(aData.Answer) && aData.Answer.length > 0;
+      }
+      return true;
+    } catch (err) {
+      // If offline or DNS endpoint blocked, allow non-blocked well-formed domains
+      return true;
+    }
+  };
+
+  if (bookForm && formStatus) {
+    bookForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = (document.getElementById('clientName')?.value || '').trim();
+      const email = (document.getElementById('clientEmail')?.value || '').trim();
+      const brief = (document.getElementById('clientBrief')?.value || '').trim();
+      const services = (scopeHiddenInput?.value || 'General Enquiry').trim();
+
+      if (!name || !email || !brief) {
+        setStatus('Please complete Name, Email Address, and Project Description.', true);
+        return;
+      }
+
+      const emailMatch = email.match(/^[^\s@]+@([a-zA-Z0-9.-]+\.[a-zA-Z]{2,})$/);
+      if (!emailMatch) {
+        setStatus('Please enter a valid email address.', true);
+        return;
+      }
+
+      const domain = emailMatch[1].toLowerCase();
+      if (disposableDomains.has(domain)) {
+        setStatus(
+          `Disposable or placeholder domains (@${domain}) are not accepted. Please enter a real email.`,
+          true
+        );
+        return;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Verifying email...';
+      }
+      setStatus('Checking email domain...', false);
+
+      const isRealDomain = await verifyDomainExists(domain);
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Request Strategy Call';
+      }
+
+      if (!isRealDomain) {
+        setStatus(
+          `The domain "@${domain}" does not appear to be a real email domain. Please enter a valid email.`,
+          true
+        );
+        return;
+      }
+
+      const subject = encodeURIComponent(`AutomateFlows Strategy Call — ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nServices: ${services}\nDescription: ${brief}`
+      );
+      setStatus(
+        `Verified! Request prepared for <strong>${services}</strong>. <a href="mailto:iizhanmirr@gmail.com?subject=${subject}&body=${body}" style="text-decoration:underline;">Open in email client →</a>`,
+        false
+      );
+    });
+  }
+
+  // 7. Sticky Scroll-to-Top Button
+  const scrollTopBtn = document.getElementById('scrollTopBtn');
+  if (scrollTopBtn) {
+    const toggleScrollBtn = () => {
+      scrollTopBtn.classList.toggle('is-visible', window.scrollY > 360);
+    };
+    window.addEventListener('scroll', toggleScrollBtn, { passive: true });
+    toggleScrollBtn();
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();

@@ -3,18 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#06060a" />
     <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
-    <title>AutomateFlows — Web &amp; App Development, Cybersecurity, AI &amp; Automation</title>
+    <title>AutomateFlows — Digital Development, Creative Studio &amp; Automation</title>
     <meta
       name="description"
-      content="AutomateFlows builds custom web and app development, cybersecurity monitoring (SOC L1), artificial intelligence and workflow automation for modern businesses — a generalist studio serving all business types and industries."
+      content="AutomateFlows builds custom web, software &amp; app development, creative studio production (graphic design, video editing, motion graphics &amp; 3D VFX), and business automation CRM systems."
     />
-    <meta name="author" content="AutomateFlows" />
-    <meta property="og:title" content="AutomateFlows — Build Smarter. Work Faster." />
+    <meta property="og:title" content="AutomateFlows — Digital Systems, Creative Studio &amp; Automation" />
     <meta
       property="og:description"
-      content="Custom Web &amp; App Development, Cybersecurity Monitoring (SOC L1), Artificial Intelligence and Workflow Automation for modern businesses."
+      content="Custom Web, Software &amp; App Development, Creative Studio (Design, Video, Motion &amp; 3D VFX), and Business Automation &amp; CRM."
     />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,7 +23,6 @@
       rel="stylesheet"
     />
     <script>
-      // Apply the stored theme before first paint so there is no flash of the wrong theme.
       (function () {
         try {
           var t = localStorage.getItem('af-theme');
@@ -34,23 +32,678 @@
         } catch (e) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-BkZixv1h.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-8ga5jc3L.js">
-    <link rel="modulepreload" crossorigin href="./assets/r3f-C9hCAKhu.js">
-    <link rel="modulepreload" crossorigin href="./assets/gsap-Cv7Rbbxj.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DloNJ9mo.css">
+    <link rel="stylesheet" href="./assets/styles.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>
-      <div style="padding: 2rem; font-family: system-ui, sans-serif; color: #fff; background: #000">
-        <h1>AutomateFlows</h1>
-        <p>Web &amp; Apps. Cybersecurity. Artificial Intelligence. Automation.</p>
-        <p>
-          This site uses JavaScript for its interactive 3D experience. Please enable JavaScript, or
-          contact us at hello@automateflows.studio to book a free strategy session.
-        </p>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="AutomateFlows Home">
+          <img
+            src="./media/automateflows-logo-dark.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-dark-theme"
+          />
+          <img
+            src="./media/automateflows-logo-light.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-light-theme"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+          <a href="#services">Services</a>
+          <a href="#work">Selected Work</a>
+          <a href="#process">Process</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Switch to light theme"
+          >
+            ☀
+          </button>
+          <a href="#book" class="btn btn-primary btn-sm nav-cta-desktop">Book a Call</a>
+          <button
+            type="button"
+            id="navBurger"
+            class="burger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
       </div>
-    </noscript>
+    </header>
+
+    <main id="top">
+      <!-- 1. Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">AutomateFlows Studio</span>
+            <h1>
+              Design That Moves.<br />
+              <span class="accent-text">Systems That Flow.</span>
+            </h1>
+            <p class="hero-lead">
+              We craft custom web &amp; app platforms, high-impact creative &amp; 3D VFX, and
+              automated CRM pipelines, unified under one studio so your business runs faster.
+            </p>
+            <div class="hero-ctas">
+              <a href="#book" class="btn btn-primary">Book a Free Strategy Call</a>
+              <a href="#services" class="btn btn-ghost">Explore Services</a>
+            </div>
+            <div class="hero-pillars" aria-label="Core capabilities">
+              <span class="pillar-chip">Digital Development</span>
+              <span class="pillar-chip">Creative Studio</span>
+              <span class="pillar-chip">Business Automation</span>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <video
+              id="heroVideo"
+              class="hero-video-el"
+              src="./media/automateflows-hero.mp4"
+              poster="./media/automateflows-hero-poster.jpg"
+              autoplay
+              loop
+              muted
+              playsinline
+            ></video>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Trusted By Brands (Scrolling Logo Bar) -->
+      <section class="trusted-section" aria-label="Trusted by brands">
+        <div class="container">
+          <p class="trusted-label">Trusted by brands</p>
+        </div>
+        <div class="trusted-logos-viewport">
+          <div class="trusted-logos-track">
+            <div class="brand-mark" title="Nitians Career Institute">
+              <img src="./media/brands/nitians-dark.png" alt="Nitians Career Institute" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/nitians-light.png" alt="Nitians Career Institute" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="Unacademy Kashmir">
+              <img src="./media/brands/unacademy.svg" alt="Unacademy Kashmir" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="Grand Sammi Hotel">
+              <img src="./media/brands/grandsammi-dark.png" alt="Grand Sammi Hotel" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/grandsammi-light.png" alt="Grand Sammi Hotel" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="Encreators">
+              <img src="./media/brands/encreators.svg" alt="Encreators" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="Aladdin Feminine House">
+              <img src="./media/brands/aladdin.png" alt="Aladdin Feminine House" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="Charagh Din">
+              <img src="./media/brands/charaghdin-dark.png" alt="Charagh Din" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/charaghdin-light.png" alt="Charagh Din" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" title="FutureX Learning">
+              <img src="./media/brands/futurex.png" alt="FutureX Learning" loading="lazy" />
+            </div>
+
+            <!-- Duplicate set for seamless infinite scroll -->
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/nitians-dark.png" alt="" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/nitians-light.png" alt="" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/unacademy.svg" alt="" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/grandsammi-dark.png" alt="" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/grandsammi-light.png" alt="" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/encreators.svg" alt="" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/aladdin.png" alt="" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/charaghdin-dark.png" alt="" class="logo-dark-theme" loading="lazy" />
+              <img src="./media/brands/charaghdin-light.png" alt="" class="logo-light-theme" loading="lazy" />
+            </div>
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./media/brands/futurex.png" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Core Services (3 Pillars) -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">What We Build</span>
+            <h2>Three focused pillars. Zero agency bloat.</h2>
+            <p>
+              Everything a modern business needs to launch, stand out visually, and convert
+              enquiries automatically.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Pillar 01 -->
+            <article class="service-card">
+              <div class="service-visual">
+                <img
+                  src="./media/service-development.png"
+                  alt="Web, Software and Application Development illustration"
+                  loading="lazy"
+                />
+              </div>
+              <span class="service-index">01 — DIGITAL DEVELOPMENT</span>
+              <h3>Digital Development</h3>
+              <p>
+                Fast, custom-engineered websites, online stores, and applications built for real
+                business workflows, never generic templates.
+              </p>
+              <ul class="service-list">
+                <li>Web Development</li>
+                <li>E-commerce Development</li>
+                <li>Application &amp; Custom Software Development</li>
+              </ul>
+            </article>
+
+            <!-- Pillar 02 -->
+            <article class="service-card">
+              <div class="service-visual">
+                <img
+                  src="./media/service-creative.png"
+                  alt="Creative Studio Graphic and Brand Design, Video Editing, Motion Graphics and 3D Animation and VFX illustration"
+                  loading="lazy"
+                />
+              </div>
+              <span class="service-index">02 — CREATIVE STUDIO</span>
+              <h3>Creative Studio</h3>
+              <p>
+                Scroll-stopping visual identity and production-grade motion work that makes your
+                brand memorable at first glance.
+              </p>
+              <ul class="service-list">
+                <li>Graphic &amp; Brand Design</li>
+                <li>Video Editing</li>
+                <li>Motion Graphics</li>
+                <li>3D Animation &amp; VFX</li>
+              </ul>
+            </article>
+
+            <!-- Pillar 03 -->
+            <article class="service-card">
+              <div class="service-visual">
+                <img
+                  src="./media/service-automation.png"
+                  alt="Business Automation CRM Development, Workflow Automation and Business Process Automation illustration"
+                  loading="lazy"
+                />
+              </div>
+              <span class="service-index">03 — BUSINESS AUTOMATION</span>
+              <h3>Business Automation</h3>
+              <p>
+                Connect your website, CRM, inbox, and daily operations into one automated system so
+                no lead or task is ever missed.
+              </p>
+              <ul class="service-list">
+                <li>CRM Development &amp; Integration</li>
+                <li>Workflow Automation</li>
+                <li>Business Process Automation</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Selected Work -->
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Selected Work</span>
+            <h2>Built to ship and convert.</h2>
+            <p>
+              Examples of how our development, creative, and CRM automation teams deliver complete
+              outcomes.
+            </p>
+          </div>
+
+          <div class="work-grid">
+            <article class="work-card">
+              <span class="work-tag">Digital Development</span>
+              <h3>Education Management Portal</h3>
+              <p>
+                Unified student admissions, course tracking, and parent notifications inside a
+                single responsive web application.
+              </p>
+              <div class="work-meta">
+                <span>Web App</span>
+                <span>•</span>
+                <span>Client Portal</span>
+                <span>•</span>
+                <span>API</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <span class="work-tag">Creative Studio</span>
+              <h3>3D Brand Launch &amp; Motion Reel</h3>
+              <p>
+                Custom 3D logo animation, kinetic typography, and high-retention product edits
+                tailored for hero sections and paid campaigns.
+              </p>
+              <div class="work-meta">
+                <span>3D VFX</span>
+                <span>•</span>
+                <span>Motion Graphics</span>
+                <span>•</span>
+                <span>Video Edit</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <span class="work-tag">Automation &amp; CRM</span>
+              <h3>Unified Lead &amp; Booking Pipeline</h3>
+              <p>
+                Captures enquiries from web forms and WhatsApp, logs them into a live CRM board,
+                and triggers instant follow-ups.
+              </p>
+              <div class="work-meta">
+                <span>CRM</span>
+                <span>•</span>
+                <span>WhatsApp</span>
+                <span>•</span>
+                <span>Workflows</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3.5 Scrolling 5-Star Testimonials -->
+      <section class="section testimonials-section" aria-label="Client Testimonials">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Client Reviews</span>
+            <h2>Rated 5.0 across development, creative &amp; automation.</h2>
+            <p>What founders and operations teams say after launching with AutomateFlows.</p>
+          </div>
+        </div>
+
+        <div class="marquee-viewport">
+          <div class="marquee-track">
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “Our admissions portal and automated student enquiry follow-ups cut manual
+                counselling workload dramatically across our Srinagar campus.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Sheikh Mubashir</strong>
+                <span>Managing Director · Nitians Career Institute</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “From crisp motion graphics and 3D VFX to workflow automation for creator
+                deliverables, AutomateFlows matches our YouTube production pace.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Abshar Abdulla</strong>
+                <span>Founder &amp; MD · Encreators</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “Clean web systems, sharp regional campaign creatives, and a CRM pipeline that
+                keeps every student enquiry tracked from day one.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Lateef Masoodi</strong>
+                <span>Director · Unacademy Kashmir</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “They elevated our brand presentation and online shopping experience for our
+                women's clothing and accessories collection.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Ruwais Ahmed Malik</strong>
+                <span>Owner · Aladdin Feminine House</span>
+              </div>
+            </article>
+
+            <!-- Duplicate set for seamless infinite scroll -->
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “Our admissions portal and automated student enquiry follow-ups cut manual
+                counselling workload dramatically across our Srinagar campus.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Sheikh Mubashir</strong>
+                <span>Managing Director · Nitians Career Institute</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “From crisp motion graphics and 3D VFX to workflow automation for creator
+                deliverables, AutomateFlows matches our YouTube production pace.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Abshar Abdulla</strong>
+                <span>Founder &amp; MD · Encreators</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “Clean web systems, sharp regional campaign creatives, and a CRM pipeline that
+                keeps every student enquiry tracked from day one.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Lateef Masoodi</strong>
+                <span>Director · Unacademy Kashmir</span>
+              </div>
+            </article>
+
+            <article class="testimonial-card" aria-hidden="true">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-quote">
+                “They elevated our brand presentation and online shopping experience for our
+                women's clothing and accessories collection.”
+              </p>
+              <div class="testimonial-author">
+                <strong>Ruwais Ahmed Malik</strong>
+                <span>Owner · Aladdin Feminine House</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Process & Interactive Scope Builder -->
+      <section id="process" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">How We Work</span>
+            <h2>Four steps from call to launch.</h2>
+            <p>Clear milestones, staging links you can test early, and full ownership at handover.</p>
+          </div>
+
+          <div class="process-grid">
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <h3>Discovery Call</h3>
+              <p>15-minute alignment on your goals, bottlenecks, and what is worth building first.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <h3>Scope &amp; Architecture</h3>
+              <p>Written flat-fee quote, clear deliverables, and visual direction before coding.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <h3>Build &amp; Craft</h3>
+              <p>Iterative sprints with live staging previews for web, creative assets, and CRM.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <h3>Launch &amp; Handover</h3>
+              <p>Clean deployment, team walkthrough, and 100% ownership of your files and domain.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Scope Builder -->
+          <div class="scope-box">
+            <div>
+              <span class="eyebrow">Scope Estimator</span>
+              <h3 style="font-family: var(--font-display); font-size: 1.45rem; margin-top: 8px;">
+                Pick what you need for your build
+              </h3>
+              <div class="scope-options">
+                <button
+                  type="button"
+                  class="scope-option"
+                  data-service="development"
+                  aria-pressed="true"
+                >
+                  <div>
+                    <strong>Digital Development</strong>
+                    <span>Web, E-commerce &amp; Application / Custom Software</span>
+                  </div>
+                  <span class="scope-check" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="3.5 8.5 6.5 11.5 12.5 4.5" />
+                    </svg>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  class="scope-option"
+                  data-service="creative"
+                  aria-pressed="false"
+                >
+                  <div>
+                    <strong>Creative Studio</strong>
+                    <span>Graphic &amp; Brand Design, Video Editing, Motion &amp; 3D VFX</span>
+                  </div>
+                  <span class="scope-check" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="3.5 8.5 6.5 11.5 12.5 4.5" />
+                    </svg>
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  class="scope-option"
+                  data-service="automation"
+                  aria-pressed="true"
+                >
+                  <div>
+                    <strong>Business Automation</strong>
+                    <span>CRM Development &amp; Integration, Workflow &amp; Process Automation</span>
+                  </div>
+                  <span class="scope-check" aria-hidden="true">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="3.5 8.5 6.5 11.5 12.5 4.5" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div class="scope-summary">
+              <h3 id="scopeTitle">Dual-Pillar Growth Build</h3>
+              <p id="scopeDesc">2 of 3 core pillars selected, built as one connected system.</p>
+              <ul id="scopeDeliverables" class="scope-deliverables"></ul>
+              <div id="scopeTimeline" class="scope-timeline">Estimated delivery: 3–6 weeks</div>
+              <a href="#book" class="btn btn-primary" style="width: 100%;">
+                Book With This Scope →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FAQ & Book a Call -->
+      <section id="faq" class="section">
+        <div class="container faq-book-grid">
+          <div>
+            <div class="section-header" style="margin-bottom: 28px;">
+              <span class="eyebrow">FAQ</span>
+              <h2>Straight answers.</h2>
+              <p>No jargon, no hidden retainers.</p>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item open">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span>Do I own my website, source code, and creative files?</span>
+                  <span class="faq-icon">−</span>
+                </button>
+                <div class="faq-panel">
+                  Yes. Once delivered, you own 100% of your domain, codebase, CRM setup, and final
+                  design/video source files.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Can I book just one service, like 3D VFX or CRM automation?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  Absolutely. Each pillar works standalone or together, so you can start with what
+                  moves the needle fastest for your business.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>How long does a typical project take?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  Creative &amp; CRM setups usually ship in 1–2 weeks; full custom web or app builds
+                  take 2–4 weeks depending on scope.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span>Will my team need technical skills to use the CRM?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-panel">
+                  No. We design clean dashboards with a recorded walkthrough so anyone on your team
+                  can manage leads from day one.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="book" class="book-card">
+            <span class="eyebrow">Start a Project</span>
+            <h3 style="margin-top: 10px;">Book a Free Strategy Call</h3>
+            <p>Tell us what you are building and we will reply within one business day.</p>
+
+            <form id="bookForm" class="form-grid" novalidate>
+              <input type="hidden" id="selectedServicesInput" name="services" value="" />
+              <div class="field">
+                <label for="clientName">Your Name *</label>
+                <input id="clientName" type="text" placeholder="Alex Morgan" required />
+              </div>
+              <div class="field">
+                <label for="clientEmail">Email Address *</label>
+                <input
+                  id="clientEmail"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <span class="field-hint">
+                  Valid personal or work email required. Fake or disposable domains are blocked.
+                </span>
+              </div>
+              <div class="field">
+                <label for="clientBrief">Project Description *</label>
+                <textarea
+                  id="clientBrief"
+                  rows="3"
+                  placeholder="Tell us about your website, 3D VFX reel, or CRM automation goals..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" id="bookSubmitBtn" class="btn btn-primary" style="width: 100%;">
+                Request Strategy Call
+              </button>
+              <div id="formStatus" class="form-status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="brand">
+              <img
+                src="./media/automateflows-logo-dark.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-dark-theme"
+              />
+              <img
+                src="./media/automateflows-logo-light.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-light-theme"
+              />
+            </a>
+            <p>
+              Digital Development, Creative Studio &amp; Business Automation. Remote-first, serving
+              clients worldwide.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Digital Development</a></li>
+              <li><a href="#services">Creative Studio</a></li>
+              <li><a href="#services">Business Automation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:iizhanmirr@gmail.com">iizhanmirr@gmail.com</a></li>
+              <li><a href="tel:+917889920734">+91 78899 20734</a></li>
+              <li><a href="#book">Book a 15-minute call</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="scrollTopBtn"
+      class="scroll-top-btn"
+      aria-label="Scroll to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+
+    <script src="./assets/app.js"></script>
   </body>
 </html>
