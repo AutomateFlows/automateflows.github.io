@@ -224,12 +224,11 @@
 
       const isRealDomain = await verifyDomainExists(domain);
 
-      if (submitBtn) {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Request Strategy Call';
-      }
-
       if (!isRealDomain) {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Request Strategy Call';
+        }
         setStatus(
           `The domain "@${domain}" does not appear to be a real email domain. Please enter a valid email.`,
           true
@@ -237,14 +236,49 @@
         return;
       }
 
-      const subject = encodeURIComponent(`AutomateFlows Strategy Call — ${name}`);
-      const body = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\nServices: ${services}\nDescription: ${brief}`
-      );
-      setStatus(
-        `Verified! Request prepared for <strong>${services}</strong>. <a href="mailto:iizhanmirr@gmail.com?subject=${subject}&body=${body}" style="text-decoration:underline;">Open in email client →</a>`,
-        false
-      );
+      if (submitBtn) {
+        submitBtn.textContent = 'Sending message...';
+      }
+      setStatus('Sending your message...', false);
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/automateflows@proton.me', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            services,
+            message: brief,
+            _subject: `AutomateFlows Strategy Call - ${name}`,
+            _replyto: email,
+            _template: 'table',
+            _captcha: 'false',
+          }),
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === false || data.success === 'false') {
+          throw new Error(data.message || 'Unable to send message right now.');
+        }
+
+        setStatus('Your message has been sent.', false);
+        bookForm.reset();
+        updateScope();
+      } catch (err) {
+        setStatus(
+          'Could not send right now. Please try again or email automateflows@proton.me directly.',
+          true
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Request Strategy Call';
+        }
+      }
     });
   }
 
