@@ -82,6 +82,9 @@
   };
 
   const updateScope = () => {
+    if (!scopeButtons.length || !scopeTitle || !scopeDesc || !scopeList || !scopeTimeline) {
+      return;
+    }
     const active = Array.from(scopeButtons)
       .filter((btn) => btn.getAttribute('aria-pressed') === 'true')
       .map((btn) => btn.dataset.service);
@@ -124,6 +127,25 @@
   });
 
   updateScope();
+
+  // Optional Contact Page Service Pills
+  const contactServicePills = document.querySelectorAll('.contact-service-pill');
+  if (contactServicePills.length && scopeHiddenInput) {
+    const syncContactServices = () => {
+      const selected = Array.from(contactServicePills)
+        .filter((btn) => btn.getAttribute('aria-pressed') === 'true')
+        .map((btn) => btn.dataset.serviceLabel);
+      scopeHiddenInput.value = selected.join(' + ');
+    };
+    contactServicePills.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pressed = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', String(!pressed));
+        syncContactServices();
+      });
+    });
+    syncContactServices();
+  }
 
   // 5. FAQ Accordion
   document.querySelectorAll('.faq-trigger').forEach((trigger) => {

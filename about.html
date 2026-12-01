@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06060a" />
+    <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
+    <title>About — AutomateFlows | Digital Development, Creative Studio &amp; Automation</title>
+    <meta
+      name="description"
+      content="Learn about AutomateFlows, a remote-first digital studio combining custom web &amp; software development, creative production, and business automation under one roof."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('af-theme');
+          if (t !== 'light' && t !== 'dark') t = 'dark';
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand" aria-label="AutomateFlows Home">
+          <img
+            src="./media/automateflows-logo-dark.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-dark-theme"
+          />
+          <img
+            src="./media/automateflows-logo-light.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-light-theme"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+          <a href="./index.html#services">Services</a>
+          <a href="./index.html#work">Solutions</a>
+          <a href="./about.html" aria-current="page">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Switch to light theme"
+          >
+            ☀
+          </button>
+          <a href="./contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Book a Call</a>
+          <button
+            type="button"
+            id="navBurger"
+            class="burger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">About AutomateFlows</span>
+          <h1>
+            One focused studio for <span class="accent-text">design, code, and automation.</span>
+          </h1>
+          <p>
+            AutomateFlows started with a straightforward goal: help businesses launch faster without
+            splitting their website, creative visuals, and lead automation across three disconnected
+            agencies.
+          </p>
+        </div>
+      </section>
+
+      <!-- Story + Highlights -->
+      <section class="section" style="padding-top: 24px;">
+        <div class="container about-story-grid">
+          <div class="about-panel">
+            <h2>Why we built AutomateFlows</h2>
+            <p>
+              Most growing brands face the same bottleneck. One freelancer builds a website, another
+              handles video edits and branding, and nobody connects incoming enquiries to a working
+              CRM.
+            </p>
+            <p>
+              We combine custom Digital Development, production-grade Creative Studio work, and
+              Business Automation into one connected system. Whether you run a hotel, an e-commerce
+              store, an educational institute, or a service business, everything works together from
+              day one.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <strong>3 Pillars</strong>
+              <span>Development, Creative Studio &amp; Automation under one team</span>
+            </div>
+            <div class="stat-card">
+              <strong>100%</strong>
+              <span>Full client ownership of codebases, domains, and source files</span>
+            </div>
+            <div class="stat-card">
+              <strong>5.0 ★</strong>
+              <span>Rated by founders across education, hospitality &amp; retail</span>
+            </div>
+            <div class="stat-card">
+              <strong>Remote-First</strong>
+              <span>Serving businesses across India and worldwide</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How We Work -->
+      <section class="section" style="padding-top: 16px;">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Our Approach</span>
+            <h2>Zero agency bloat. Direct execution.</h2>
+            <p>
+              You work directly with the builders shipping your website, motion graphics, and CRM
+              workflows.
+            </p>
+          </div>
+
+          <div class="process-grid" style="margin-bottom: 0;">
+            <div class="process-step">
+              <span class="step-num">01</span>
+              <h3>Clarity First</h3>
+              <p>Every build starts with a clear scope, timeline, and measurable business goal.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">02</span>
+              <h3>Custom Craft</h3>
+              <p>No cookie-cutter templates. Every site, logo, and reel is tailored to your brand.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">03</span>
+              <h3>Connected Systems</h3>
+              <p>Forms, WhatsApp, and CRM pipelines are wired cleanly so zero leads slip away.</p>
+            </div>
+            <div class="process-step">
+              <span class="step-num">04</span>
+              <h3>Built to Own</h3>
+              <p>Clean handoff with walkthroughs so your team can operate confidently from day one.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="section" style="padding-top: 16px;">
+        <div class="container">
+          <div class="cta-banner">
+            <div>
+              <h2>Ready to build something that moves?</h2>
+              <p>Share your project goals and get a tailored plan within one business day.</p>
+            </div>
+            <div class="hero-ctas" style="margin-bottom: 0;">
+              <a href="./contact.html" class="btn btn-primary">Contact Us →</a>
+              <a href="./index.html#services" class="btn btn-ghost">Explore Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="brand">
+              <img
+                src="./media/automateflows-logo-dark.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-dark-theme"
+              />
+              <img
+                src="./media/automateflows-logo-light.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-light-theme"
+              />
+            </a>
+            <p>
+              Digital Development, Creative Studio &amp; Business Automation. Remote-first, serving
+              clients worldwide.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="./index.html#services">Services</a></li>
+              <li><a href="./index.html#work">Solutions</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:automateflows@proton.me">automateflows@proton.me</a></li>
+              <li><a href="tel:+917889920734">+91 78899 20734</a></li>
+              <li><a href="./contact.html">Book a 15-minute call</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="scrollTopBtn"
+      class="scroll-top-btn"
+      aria-label="Scroll to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>
