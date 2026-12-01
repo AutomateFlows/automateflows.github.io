@@ -1500,3 +1500,59 @@ html[data-theme='light'] .trusted-section {
     grid-template-columns: 1fr;
   }
 }
+
+/* LinkedIn Follow CTA & Footer Social */
+.linkedin-follow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 500;
+  transition: border-color var(--transition), color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.linkedin-follow-link svg,
+.footer-inline-link svg {
+  width: 15px;
+  height: 15px;
+  color: var(--accent-light);
+  flex-shrink: 0;
+}
+
+.linkedin-follow-link:hover {
+  border-color: var(--border-hover);
+  background: var(--accent-soft);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.footer-social {
+  margin-top: 16px;
+}
+
+.footer-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.book-social-row {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.book-social-row span {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
