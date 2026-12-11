@@ -264,7 +264,7 @@
       setStatus('Sending your message...', false);
 
       try {
-        const res = await fetch('https://formsubmit.co/ajax/automateflows@proton.me', {
+        const res = await fetch('https://formsubmit.co/ajax/automateflows.in@gmail.com', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -292,7 +292,7 @@
         updateScope();
       } catch (err) {
         setStatus(
-          'Could not send right now. Please try again or email automateflows@proton.me directly.',
+          'Could not send right now. Please try again or email automateflows.in@gmail.com directly.',
           true
         );
       } finally {
