@@ -15,7 +15,7 @@
     }
   };
 
-  const currentTheme = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  const currentTheme = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   applyTheme(currentTheme);
 
   if (themeBtn) {
@@ -74,8 +74,8 @@
       label: 'Business Automation',
       deliverables: [
         'CRM Development & Integration',
-        'Workflow Automation',
-        'Business Process Automation',
+        'WhatsApp Chatbot & Automated Follow-Ups',
+        'Workflow & Business Process Automation',
       ],
       weeks: [1, 2],
     },
@@ -315,6 +315,22 @@
 
     scrollTopBtn.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 8. Blog Category Filter
+  const blogFilterBtns = document.querySelectorAll('.blog-filter-btn');
+  const blogCards = document.querySelectorAll('.blog-card[data-category]');
+  if (blogFilterBtns.length && blogCards.length) {
+    blogFilterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter || 'all';
+        blogFilterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        blogCards.forEach((card) => {
+          const show = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('is-hidden', !show);
+        });
+      });
     });
   }
 })();

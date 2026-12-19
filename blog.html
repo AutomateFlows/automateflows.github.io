@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5fa" />
+    <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
+    <link rel="canonical" href="https://automateflows.github.io/blog.html" />
+    <title>Blog — AutomateFlows | Web Development, Creative Studio &amp; Automation Guides</title>
+    <meta
+      name="description"
+      content="Practical guides on direct hotel booking websites, e-commerce growth, video editing &amp; motion graphics, brand consistency, WhatsApp chatbots, and CRM automation."
+    />
+    <meta property="og:title" content="AutomateFlows Blog — Practical Guides for Growing Businesses" />
+    <meta
+      property="og:description"
+      content="Actionable insights on websites, branding, motion production, WhatsApp chatbots, and CRM automation."
+    />
+    <meta property="og:url" content="https://automateflows.github.io/blog.html" />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "AutomateFlows Blog",
+        "url": "https://automateflows.github.io/blog.html",
+        "description": "Practical guides on web development, creative studio production, WhatsApp chatbots, and CRM automation.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "AutomateFlows",
+          "url": "https://automateflows.github.io/"
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('af-theme');
+          if (t !== 'light' && t !== 'dark') t = 'light';
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand" aria-label="AutomateFlows Home">
+          <img
+            src="./media/automateflows-logo-dark.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-dark-theme"
+          />
+          <img
+            src="./media/automateflows-logo-light.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-light-theme"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+          <a href="./index.html#services">Services</a>
+          <a href="./index.html#work">Solutions</a>
+          <a href="./blog.html" aria-current="page">Blog</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Switch to dark theme"
+          >
+            ☾
+          </button>
+          <a href="./contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Book a Call</a>
+          <button
+            type="button"
+            id="navBurger"
+            class="burger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">AutomateFlows Blog</span>
+          <h1>
+            Practical guides for <span class="accent-text">web, creative, and automation.</span>
+          </h1>
+          <p>
+            Straightforward articles for hotel owners, e-commerce founders, institutes, and service
+            businesses looking to win more customers online.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 12px;">
+        <div class="container">
+          <div class="blog-filter-bar" role="group" aria-label="Filter articles by pillar">
+            <button type="button" class="blog-filter-btn" data-filter="all" aria-pressed="true">
+              All Articles (6)
+            </button>
+            <button
+              type="button"
+              class="blog-filter-btn"
+              data-filter="development"
+              aria-pressed="false"
+            >
+              Digital Development
+            </button>
+            <button
+              type="button"
+              class="blog-filter-btn"
+              data-filter="creative"
+              aria-pressed="false"
+            >
+              Creative Studio
+            </button>
+            <button
+              type="button"
+              class="blog-filter-btn"
+              data-filter="automation"
+              aria-pressed="false"
+            >
+              Business Automation
+            </button>
+          </div>
+
+          <div class="blog-grid">
+            <a
+              href="./blog/direct-hotel-booking-websites.html"
+              class="blog-card"
+              data-category="development"
+            >
+              <span class="work-tag">Digital Development</span>
+              <h2>Direct Hotel Booking Websites: How Hotels Save on OTA Commissions</h2>
+              <p>
+                Why relying only on third-party travel platforms cuts into room margins, and what a
+                direct booking website needs to convert guests.
+              </p>
+              <div class="blog-card-meta">
+                <span>5 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+
+            <a
+              href="./blog/ecommerce-store-vs-instagram-dms.html"
+              class="blog-card"
+              data-category="development"
+            >
+              <span class="work-tag">Digital Development</span>
+              <h2>Custom E-Commerce Store vs. Selling Through Instagram DMs</h2>
+              <p>
+                Compare manual DM ordering against a fast mobile-first storefront with catalog
+                browsing, checkout, and automated order confirmation.
+              </p>
+              <div class="blog-card-meta">
+                <span>5 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+
+            <a
+              href="./blog/video-editing-motion-graphics-conversion.html"
+              class="blog-card"
+              data-category="creative"
+            >
+              <span class="work-tag">Creative Studio</span>
+              <h2>Why Branded Video Editing &amp; Motion Graphics Outperform Static Posts</h2>
+              <p>
+                How paced cuts, kinetic captions, and clean motion graphics hold viewer attention
+                and turn casual scrollers into qualified enquiries.
+              </p>
+              <div class="blog-card-meta">
+                <span>4 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+
+            <a
+              href="./blog/logo-banners-brand-consistency.html"
+              class="blog-card"
+              data-category="creative"
+            >
+              <span class="work-tag">Creative Studio</span>
+              <h2>Logo, Banners &amp; Visual Consistency: How Growing Brands Look Established</h2>
+              <p>
+                A practical checklist for aligning your logo, color system, social media banners,
+                and website so new customers trust your brand immediately.
+              </p>
+              <div class="blog-card-meta">
+                <span>4 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+
+            <a
+              href="./blog/whatsapp-chatbot-crm-automation.html"
+              class="blog-card"
+              data-category="automation"
+            >
+              <span class="work-tag">Business Automation</span>
+              <h2>WhatsApp Chatbot &amp; CRM Setup: How to Stop Losing Leads in DMs</h2>
+              <p>
+                Turn incoming WhatsApp and website enquiries into structured CRM deals with instant
+                automated responses and clear follow-up tracking.
+              </p>
+              <div class="blog-card-meta">
+                <span>6 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+
+            <a
+              href="./blog/automated-enquiry-follow-ups.html"
+              class="blog-card"
+              data-category="automation"
+            >
+              <span class="work-tag">Business Automation</span>
+              <h2>Automated Enquiry Follow-Ups for Hotels, Institutes &amp; Service Businesses</h2>
+              <p>
+                Speed wins enquiries. Learn how simple follow-up sequences convert more bookings and
+                admissions without adding manual workload.
+              </p>
+              <div class="blog-card-meta">
+                <span>5 min read</span>
+                <span class="blog-card-read">Read →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="brand">
+              <img
+                src="./media/automateflows-logo-dark.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-dark-theme"
+              />
+              <img
+                src="./media/automateflows-logo-light.png"
+                alt="AutomateFlows"
+                class="brand-logo logo-light-theme"
+              />
+            </a>
+            <p>
+              Digital Development, Creative Studio &amp; Business Automation. Remote-first, serving
+              clients worldwide.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://www.linkedin.com/company/automate-flows-in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="linkedin-follow-link"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                Follow us on LinkedIn
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="./index.html#services">Services</a></li>
+              <li><a href="./index.html#work">Solutions</a></li>
+              <li><a href="./blog.html">Blog</a></li>
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:automateflows.in@gmail.com">automateflows.in@gmail.com</a></li>
+              <li><a href="./contact.html">Book a 15-minute call</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+          <div class="footer-legal">
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button
+      type="button"
+      id="scrollTopBtn"
+      class="scroll-top-btn"
+      aria-label="Scroll to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

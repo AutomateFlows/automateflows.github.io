@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06060a" />
+    <meta name="theme-color" content="#f4f5fa" />
     <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
     <title>About — AutomateFlows | Digital Development, Creative Studio &amp; Automation</title>
     <meta
@@ -20,7 +20,7 @@
       (function () {
         try {
           var t = localStorage.getItem('af-theme');
-          if (t !== 'light' && t !== 'dark') t = 'dark';
+          if (t !== 'light' && t !== 'dark') t = 'light';
           document.documentElement.setAttribute('data-theme', t);
           document.documentElement.style.colorScheme = t;
         } catch (e) {}
@@ -50,6 +50,7 @@
         <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
           <a href="./index.html#services">Services</a>
           <a href="./index.html#work">Solutions</a>
+          <a href="./blog.html">Blog</a>
           <a href="./about.html" aria-current="page">About</a>
           <a href="./contact.html">Contact</a>
         </nav>
@@ -227,6 +228,7 @@
             <ul>
               <li><a href="./index.html#services">Services</a></li>
               <li><a href="./index.html#work">Solutions</a></li>
+              <li><a href="./blog.html">Blog</a></li>
               <li><a href="./about.html">About Us</a></li>
               <li><a href="./contact.html">Contact</a></li>
             </ul>
@@ -242,7 +244,11 @@
         </div>
 
         <div class="footer-bottom">
-          <span>© 2025 AutomateFlows. All rights reserved.</span>
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+          <div class="footer-legal">
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+          </div>
         </div>
       </div>
     </footer>

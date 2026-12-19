@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5fa" />
+    <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
+    <title>Terms of Service — AutomateFlows</title>
+    <meta
+      name="description"
+      content="Terms of Service governing use of the AutomateFlows website and project engagements."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('af-theme');
+          if (t !== 'light' && t !== 'dark') t = 'light';
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="./index.html" class="brand" aria-label="AutomateFlows Home">
+          <img
+            src="./media/automateflows-logo-dark.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-dark-theme"
+          />
+          <img
+            src="./media/automateflows-logo-light.png"
+            alt="AutomateFlows"
+            class="brand-logo logo-light-theme"
+          />
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+          <a href="./index.html#services">Services</a>
+          <a href="./index.html#work">Solutions</a>
+          <a href="./blog.html">Blog</a>
+          <a href="./about.html">About</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Switch to dark theme"
+          >
+            ☾
+          </button>
+          <a href="./contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Book a Call</a>
+          <button
+            type="button"
+            id="navBurger"
+            class="burger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Legal</span>
+          <h1>Terms of <span class="accent-text">Service</span></h1>
+          <p>Last updated: December 2026</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 16px;">
+        <div class="container">
+          <div class="legal-content">
+            <h2>1. Scope of Services</h2>
+            <p>
+              AutomateFlows provides custom Digital Development, Creative Studio production, and
+              Business Automation (including WhatsApp Chatbot and CRM workflows). Specific
+              deliverables, timelines, and pricing are confirmed in writing before project work
+              begins.
+            </p>
+
+            <h2>2. Client Ownership</h2>
+            <p>
+              Upon completion and final payment of an agreed project, clients own 100% of their
+              delivered domain, codebase, CRM setup, and final design or video source files, unless
+              otherwise specified for third-party licensed assets.
+            </p>
+
+            <h2>3. Website Use</h2>
+            <p>
+              Estimates shown in our Scope Estimator are indicative only and do not constitute a
+              binding quote. Please avoid submitting spam, unlawful content, or inaccurate contact
+              information through our enquiry forms.
+            </p>
+
+            <h2>4. Contact</h2>
+            <p>
+              Questions about these terms can be sent to
+              <a href="mailto:automateflows.in@gmail.com" style="text-decoration: underline;"
+                >automateflows.in@gmail.com</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+          <div class="footer-legal">
+            <a href="./index.html">Home</a>
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/app.js"></script>
+  </body>
+</html>

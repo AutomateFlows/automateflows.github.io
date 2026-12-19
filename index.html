@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#06060a" />
+    <meta name="theme-color" content="#f4f5fa" />
     <link rel="icon" type="image/png" href="./media/automateflows-logo-light.png" />
     <title>AutomateFlows — Digital Development, Creative Studio &amp; Automation</title>
     <meta
@@ -26,7 +26,7 @@
       (function () {
         try {
           var t = localStorage.getItem('af-theme');
-          if (t !== 'light' && t !== 'dark') t = 'dark';
+          if (t !== 'light' && t !== 'dark') t = 'light';
           document.documentElement.setAttribute('data-theme', t);
           document.documentElement.style.colorScheme = t;
         } catch (e) {}
@@ -56,6 +56,7 @@
         <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
           <a href="#services">Services</a>
           <a href="#work">Solutions</a>
+          <a href="./blog.html">Blog</a>
           <a href="./about.html">About</a>
           <a href="./contact.html">Contact</a>
         </nav>
@@ -259,19 +260,19 @@
               </p>
               <ul class="service-list">
                 <li>CRM Development &amp; Integration</li>
-                <li>Workflow Automation</li>
-                <li>Business Process Automation</li>
+                <li>WhatsApp Chatbot &amp; Automation</li>
+                <li>Workflow &amp; Process Automation</li>
               </ul>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- 3. Solutions -->
+      <!-- 3. Use Cases -->
       <section id="work" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">Solutions</span>
+            <span class="eyebrow">Use Cases</span>
             <h2>Built to ship and convert.</h2>
             <p>
               Real-world solutions across hospitality, e-commerce, brand media, and automated
@@ -281,7 +282,27 @@
 
           <div class="work-grid">
             <article class="work-card">
-              <span class="work-tag">Digital Development</span>
+              <div class="work-preview" aria-hidden="true">
+                <div class="mock-topbar">
+                  <span class="mock-dot"></span>
+                  <span class="mock-dot"></span>
+                  <span class="mock-dot"></span>
+                  <span class="mock-url">stay-srinagar.com</span>
+                </div>
+                <div class="mock-hero-box">
+                  <span class="mock-title-line"></span>
+                  <span class="mock-sub-line"></span>
+                  <div class="mock-btn-row">
+                    <span class="mock-cta">Book Direct</span>
+                    <span class="mock-price">0% OTA Fee</span>
+                  </div>
+                </div>
+                <div class="mock-grid-2">
+                  <div class="mock-mini-card">Rooms &amp; Rates</div>
+                  <div class="mock-mini-card">Online Store</div>
+                </div>
+              </div>
+              <span class="work-tag">Hotels &amp; E-Commerce</span>
               <h3>Hotel, E-Commerce &amp; Business Websites</h3>
               <p>
                 Custom-built websites for hotels, online stores, and service businesses with direct
@@ -297,7 +318,23 @@
             </article>
 
             <article class="work-card">
-              <span class="work-tag">Creative Studio</span>
+              <div class="work-preview" aria-hidden="true">
+                <div class="mock-studio-stage">
+                  <div class="mock-reel-card">
+                    <span class="mock-play">▶</span>
+                    <span>Brand Reel</span>
+                  </div>
+                  <div class="mock-reel-card">
+                    <span class="mock-play">◆</span>
+                    <span>Logo &amp; Banner</span>
+                  </div>
+                </div>
+                <div class="mock-timeline">
+                  <div class="mock-track"><span style="width: 78%;"></span></div>
+                  <div class="mock-track"><span style="width: 56%;"></span></div>
+                </div>
+              </div>
+              <span class="work-tag">Brand &amp; Social Growth</span>
               <h3>Brand Recognition &amp; Motion Production</h3>
               <p>
                 Custom logos, social media banners, high-retention video editing, and motion
@@ -313,20 +350,62 @@
             </article>
 
             <article class="work-card">
-              <span class="work-tag">Business Automation</span>
-              <h3>Lead Capture &amp; CRM Workflows</h3>
+              <div class="work-preview" aria-hidden="true">
+                <div class="mock-chat">
+                  <div class="mock-bubble incoming">Hi, is a deluxe room open this Friday?</div>
+                  <div class="mock-bubble outgoing">Yes! Instant quote sent. Book in 1 tap.</div>
+                  <span class="mock-status-pill">● Synced to CRM</span>
+                </div>
+              </div>
+              <span class="work-tag">Lead &amp; Enquiry Teams</span>
+              <h3>WhatsApp Chatbot &amp; CRM Workflows</h3>
               <p>
                 Automated enquiry routing from web forms and WhatsApp into a structured CRM,
                 triggering instant follow-ups and booking reminders without manual work.
               </p>
               <div class="work-meta">
-                <span>CRM</span>
+                <span>WhatsApp Chatbot</span>
                 <span>•</span>
-                <span>Workflows</span>
+                <span>CRM</span>
                 <span>•</span>
                 <span>Auto Follow-Up</span>
               </div>
             </article>
+          </div>
+
+          <div class="industries-strip" aria-label="Industries we serve">
+            <span class="strip-label">Industries</span>
+            <span class="industry-chip">Hotels &amp; Hospitality</span>
+            <span class="industry-chip">E-Commerce &amp; Retail</span>
+            <span class="industry-chip">Education &amp; Coaching</span>
+            <span class="industry-chip">Local &amp; Service Businesses</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3.2 Before vs. AutomateFlows -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container">
+          <div class="comparison-grid">
+            <div class="comparison-card">
+              <span class="comp-tag">The Old Way</span>
+              <h3>Three separate vendors</h3>
+              <ul class="comparison-list">
+                <li><span class="mark">×</span>One freelancer for the website, another for video, and nobody connecting your leads.</li>
+                <li><span class="mark">×</span>Inconsistent brand visuals across your site, social banners, and ads.</li>
+                <li><span class="mark">×</span>Enquiries lost in DMs and spreadsheets with slow manual follow-ups.</li>
+              </ul>
+            </div>
+
+            <div class="comparison-card is-after">
+              <span class="comp-tag">With AutomateFlows</span>
+              <h3>One connected studio</h3>
+              <ul class="comparison-list">
+                <li><span class="mark">✓</span>Custom website, brand media, and CRM automation built together from day one.</li>
+                <li><span class="mark">✓</span>Unified visual identity across web, video edits, motion graphics, and 3D VFX.</li>
+                <li><span class="mark">✓</span>Instant WhatsApp chatbot replies and live CRM tracking so every lead is captured.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -523,7 +602,7 @@
                 >
                   <div>
                     <strong>Business Automation</strong>
-                    <span>CRM Development &amp; Integration, Workflow &amp; Process Automation</span>
+                    <span>WhatsApp Chatbot, CRM Integration &amp; Workflow Automation</span>
                   </div>
                   <span class="scope-check" aria-hidden="true">
                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -641,6 +720,9 @@
               <button type="submit" id="bookSubmitBtn" class="btn btn-primary" style="width: 100%;">
                 Request Strategy Call
               </button>
+              <p class="form-trust-note">
+                No spam. We only use your details to reply about your project.
+              </p>
               <div id="formStatus" class="form-status" aria-live="polite"></div>
             </form>
             <div class="book-social-row">
@@ -703,6 +785,7 @@
             <ul>
               <li><a href="#services">Services</a></li>
               <li><a href="#work">Solutions</a></li>
+              <li><a href="./blog.html">Blog</a></li>
               <li><a href="./about.html">About Us</a></li>
               <li><a href="./contact.html">Contact</a></li>
             </ul>
@@ -713,25 +796,16 @@
             <ul>
               <li><a href="mailto:automateflows.in@gmail.com">automateflows.in@gmail.com</a></li>
               <li><a href="#book">Book a 15-minute call</a></li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/company/automate-flows-in/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="footer-inline-link"
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
-                  </svg>
-                  LinkedIn
-                </a>
-              </li>
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>© 2025 AutomateFlows. All rights reserved.</span>
+          <span>© 2026 AutomateFlows. All rights reserved.</span>
+          <div class="footer-legal">
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+          </div>
         </div>
       </div>
     </footer>
