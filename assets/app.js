@@ -7,7 +7,7 @@
     root.setAttribute('data-theme', theme);
     root.style.colorScheme = theme;
     try {
-      localStorage.setItem('af-theme', theme);
+      localStorage.setItem('af-theme-v2', theme);
     } catch (e) {}
     if (themeBtn) {
       themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
