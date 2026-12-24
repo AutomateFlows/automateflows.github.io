@@ -1569,6 +1569,15 @@ html[data-theme='light'] .trusted-section {
 
 .footer-social {
   margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.book-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .footer-inline-link {
