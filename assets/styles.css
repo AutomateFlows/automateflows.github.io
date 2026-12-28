@@ -970,6 +970,36 @@ html[data-theme='light'] .hero-video-el {
   background: var(--accent-soft);
 }
 
+.training-callout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
+  margin-bottom: 32px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.training-callout h3 {
+  font-size: 1.35rem;
+  margin: 8px 0 6px;
+}
+
+.training-callout p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  max-width: 640px;
+}
+
+.training-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 .form-status {
   margin-top: 12px;
   font-size: 0.9rem;
