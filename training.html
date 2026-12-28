@@ -119,16 +119,16 @@
               <span class="intern-step-num">02</span>
               <h3>Complete Self-Paced Training</h3>
               <p>
-                Learn through the week-by-week modules at your own speed. Need help? Reach our team
-                anytime through the built-in Learner Support form.
+                Learn through the week-by-week modules at your own speed. Need help? Email
+                <code>automateflows.in@gmail.com</code> anytime with your question.
               </p>
             </article>
             <article class="intern-step-card">
               <span class="intern-step-num">03</span>
-              <h3>Ship Your Internship Project</h3>
+              <h3>Ship &amp; Email Your Project</h3>
               <p>
-                Apply what you learned in the hands-on project phase and submit your GitHub repo,
-                live link, or Google Drive portfolio for evaluation.
+                Apply what you learned in the hands-on project phase and email your GitHub repo,
+                live link, or Google Drive portfolio to <code>automateflows.in@gmail.com</code>.
               </p>
             </article>
             <article class="intern-step-card">
@@ -240,28 +240,20 @@
         </div>
       </section>
 
-      <!-- Enroll / Submit / Assistance Portal -->
+      <!-- Enroll Form -->
       <section id="portal" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">Intern Portal</span>
-            <h2>Enroll, Submit Project, or Request Assistance</h2>
-            <p>Everything routes directly to our team at <code>automateflows.in@gmail.com</code>.</p>
+            <span class="eyebrow">Enroll Now</span>
+            <h2>Enroll in the Training Program</h2>
+            <p>
+              Submit your enrollment details and resume below. Once enrolled, project submissions and
+              learner assistance are handled directly via email at
+              <code>automateflows.in@gmail.com</code>.
+            </p>
           </div>
 
           <div class="book-card" style="max-width: 820px; margin: 0 auto;">
-            <div class="intern-tabs" role="tablist" aria-label="Portal Actions" style="margin-bottom: 24px;">
-              <button type="button" class="intern-tab is-active" data-portal-tab="enroll" role="tab" aria-selected="true">
-                1. Enroll Now
-              </button>
-              <button type="button" class="intern-tab" data-portal-tab="submit" role="tab" aria-selected="false">
-                2. Submit Final Project
-              </button>
-              <button type="button" class="intern-tab" data-portal-tab="assist" role="tab" aria-selected="false">
-                3. Request Assistance
-              </button>
-            </div>
-
             <form id="internPortalForm" class="form-grid" novalidate>
               <input type="hidden" id="portalActionType" name="action_type" value="Enroll in Program" />
 
@@ -364,9 +356,9 @@
             <details class="faq-item">
               <summary>How do I get assistance if I get stuck on a module?</summary>
               <p>
-                Use the <strong>Request Assistance</strong> tab in the portal above or email
-                <a href="mailto:automateflows.in@gmail.com">automateflows.in@gmail.com</a> with your
-                module name and blocker.
+                Email <a href="mailto:automateflows.in@gmail.com">automateflows.in@gmail.com</a>
+                anytime with your track, module name, and blocker—or to submit your completed
+                project.
               </p>
             </details>
             <details class="faq-item">
@@ -673,8 +665,6 @@
               var selTrack = document.getElementById('internTrack');
               if (selDur) selDur.value = btn.getAttribute('data-plan');
               if (selTrack) selTrack.value = btn.getAttribute('data-track');
-              var enrollTab = document.querySelector('[data-portal-tab="enroll"]');
-              if (enrollTab) enrollTab.click();
               document.getElementById('portal').scrollIntoView({ behavior: 'smooth' });
             });
           });
@@ -757,52 +747,7 @@
           });
         }
 
-        // 4. Portal Tabs & FormSubmit
-        var portalConfig = {
-          enroll: {
-            action: 'Enroll in Program',
-            extraLabel: 'College / Background & WhatsApp Number',
-            extraPlaceholder: 'e.g. B.Tech CS, +91 98XXXXXXXX',
-            notesLabel: 'Goals or Questions (Optional)',
-            notesPlaceholder: 'Share your current skill level or any questions...',
-            btn: 'Submit Enrollment Request →'
-          },
-          submit: {
-            action: 'Submit Final Project',
-            extraLabel: 'Live Project URL / GitHub Repo / Drive Link',
-            extraPlaceholder: 'https://github.com/... or https://drive.google.com/...',
-            notesLabel: 'Project Summary & Documentation',
-            notesPlaceholder: 'Briefly describe what you built and any setup instructions...',
-            btn: 'Submit Project for Review →'
-          },
-          assist: {
-            action: 'Intern Assistance Request',
-            extraLabel: 'Current Module / Week (e.g. Web Week 3)',
-            extraPlaceholder: 'e.g. Web Development — Week 3 JS Forms',
-            notesLabel: 'Describe Your Question or Blocker',
-            notesPlaceholder: 'Share the exact issue, error, or link where you need help...',
-            btn: 'Send Assistance Request →'
-          }
-        };
-
-        document.querySelectorAll('[data-portal-tab]').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            var mode = btn.getAttribute('data-portal-tab');
-            var cfg = portalConfig[mode];
-            document.querySelectorAll('[data-portal-tab]').forEach(function (b) {
-              var active = b === btn;
-              b.classList.toggle('is-active', active);
-              b.setAttribute('aria-selected', active ? 'true' : 'false');
-            });
-            document.getElementById('portalActionType').value = cfg.action;
-            document.getElementById('portalExtraLabel').textContent = cfg.extraLabel;
-            document.getElementById('internExtra').placeholder = cfg.extraPlaceholder;
-            document.getElementById('portalNotesLabel').textContent = cfg.notesLabel;
-            document.getElementById('internNotes').placeholder = cfg.notesPlaceholder;
-            document.getElementById('portalSubmitBtn').textContent = cfg.btn;
-          });
-        });
-
+        // 4. Enroll FormSubmit (with Resume Attachment)
         var portalForm = document.getElementById('internPortalForm');
         var portalStatus = document.getElementById('portalStatus');
         var portalSubmitBtn = document.getElementById('portalSubmitBtn');
