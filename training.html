@@ -305,6 +305,17 @@
                 />
               </div>
 
+              <div class="field" id="portalResumeField">
+                <label for="internResume">Attach Resume / CV (PDF or DOCX)</label>
+                <input
+                  id="internResume"
+                  name="attachment"
+                  type="file"
+                  accept=".pdf,.doc,.docx"
+                />
+                <span class="field-hint">Optional for assistance, recommended for enrollment &amp; fellowship.</span>
+              </div>
+
               <div class="field">
                 <label for="internNotes" id="portalNotesLabel">Goals or Questions (Optional)</label>
                 <textarea
@@ -809,20 +820,23 @@
             portalStatus.textContent = 'Sending...';
             portalStatus.className = 'form-status';
             try {
-              var payload = {
-                _subject: '[AutomateFlows Training] ' + document.getElementById('portalActionType').value + ' — ' + name,
-                action_type: document.getElementById('portalActionType').value,
-                name: name,
-                email: email,
-                track: document.getElementById('internTrack').value,
-                duration_plan: document.getElementById('internDuration').value,
-                extra_info: document.getElementById('internExtra').value.trim(),
-                notes: document.getElementById('internNotes').value.trim()
-              };
+              var fd = new FormData();
+              fd.append('_subject', '[AutomateFlows Training] ' + document.getElementById('portalActionType').value + ' — ' + name);
+              fd.append('action_type', document.getElementById('portalActionType').value);
+              fd.append('name', name);
+              fd.append('email', email);
+              fd.append('track', document.getElementById('internTrack').value);
+              fd.append('duration_plan', document.getElementById('internDuration').value);
+              fd.append('extra_info', document.getElementById('internExtra').value.trim());
+              fd.append('notes', document.getElementById('internNotes').value.trim());
+              var resumeInput = document.getElementById('internResume');
+              if (resumeInput && resumeInput.files && resumeInput.files[0]) {
+                fd.append('attachment', resumeInput.files[0]);
+              }
               var res = await fetch('https://formsubmit.co/ajax/automateflows.in@gmail.com', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-                body: JSON.stringify(payload)
+                headers: { Accept: 'application/json' },
+                body: fd
               });
               if (!res.ok) throw new Error('HTTP ' + res.status);
               portalStatus.textContent = 'Received! Check your email shortly for next steps.';
