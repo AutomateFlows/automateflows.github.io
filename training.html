@@ -143,244 +143,54 @@
         </div>
       </section>
 
-      <!-- Pricing Tiers -->
+      <!-- Unified Program Finder: Track + Duration + Price + Syllabus Together -->
       <section id="pricing" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">Program Tiers</span>
-            <h2>Choose Your Training Duration</h2>
-            <p>One-time training &amp; certification fee. Certificates are awarded only after passing project evaluation.</p>
+            <span class="eyebrow">Programs, Pricing &amp; Syllabus</span>
+            <h2>Pick Your Track &amp; Duration</h2>
+            <p>
+              Filter by skill track and duration to see the exact syllabus, real-world project
+              briefs, and one-time training fee together.
+            </p>
           </div>
 
-          <div class="intern-pricing-grid">
-            <article class="intern-price-card">
-              <div class="intern-price-head">
-                <span class="intern-tier-tag">1 Month</span>
-                <h3>Foundation Training</h3>
-                <div class="intern-price">₹999 <span>/ $15 USD</span></div>
-                <p>Best for beginners learning core skills &amp; completing their first guided project.</p>
+          <div class="intern-filter-bar">
+            <div class="intern-filter-group">
+              <span class="intern-filter-label">1. Skill Track</span>
+              <div class="intern-tabs" role="tablist" aria-label="Skill Tracks">
+                <button type="button" class="intern-tab is-active" data-track-tab="web" role="tab" aria-selected="true">
+                  Web &amp; App Development
+                </button>
+                <button type="button" class="intern-tab" data-track-tab="creative" role="tab" aria-selected="false">
+                  Creative Studio &amp; 3D VFX
+                </button>
+                <button type="button" class="intern-tab" data-track-tab="automation" role="tab" aria-selected="false">
+                  Business Automation &amp; CRM
+                </button>
               </div>
-              <ul class="intern-feature-list">
-                <li>✓ Self-guided Week 1–4 training syllabus</li>
-                <li>✓ 1 guided real-world project brief</li>
-                <li>✓ Rubric-based project evaluation</li>
-                <li>✓ Verified Training &amp; Project Certificate (<code>AF-INT</code> ID)</li>
-                <li>✓ Email &amp; form learner support</li>
-              </ul>
-              <button
-                type="button"
-                class="btn btn-ghost intern-select-plan"
-                data-plan="1 Month — Foundation Training (₹999 / $15)"
-              >
-                Join 1-Month Training →
-              </button>
-            </article>
+            </div>
 
-            <article class="intern-price-card intern-price-featured">
-              <div class="intern-popular-badge">Most Popular</div>
-              <div class="intern-price-head">
-                <span class="intern-tier-tag">3 Months</span>
-                <h3>Builder Certification</h3>
-                <div class="intern-price">₹1,999 <span>/ $29 USD</span></div>
-                <p>Best for students &amp; job seekers building a multi-project portfolio with internship experience.</p>
-              </div>
-              <ul class="intern-feature-list">
-                <li>✓ Everything in 1-Month Foundation Training</li>
-                <li>✓ Full Month 1–3 advanced curriculum</li>
-                <li>✓ 3 portfolio-grade real-world projects</li>
-                <li>✓ Written rubric feedback on submissions</li>
-                <li>✓ Verified Certificate + Letter of Recommendation (LoR)</li>
-              </ul>
-              <button
-                type="button"
-                class="btn btn-primary intern-select-plan"
-                data-plan="3 Months — Builder Certification (₹1,999 / $29)"
-              >
-                Join 3-Month Training →
-              </button>
-            </article>
-
-            <article class="intern-price-card">
-              <div class="intern-price-head">
-                <span class="intern-tier-tag">6 Months</span>
-                <h3>Studio Fellowship</h3>
-                <div class="intern-price">₹2,999 <span>/ $39 USD</span></div>
-                <p>Complete industrial training &amp; internship project track with capstone &amp; freelance eligibility.</p>
-              </div>
-              <ul class="intern-feature-list">
-                <li>✓ Everything in 3-Month Builder Certification</li>
-                <li>✓ 1 production-grade Capstone Project</li>
-                <li>✓ GitHub / Behance / Portfolio audit</li>
-                <li>✓ Verified Certificate + Detailed LoR</li>
-                <li>✓ Priority consideration for paid AutomateFlows freelance work</li>
-              </ul>
-              <button
-                type="button"
-                class="btn btn-ghost intern-select-plan"
-                data-plan="6 Months — Studio Fellowship (₹2,999 / $39)"
-              >
-                Join 6-Month Training →
-              </button>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Curriculum & Project Briefs -->
-      <section id="curriculum" class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="eyebrow">Tracks &amp; Syllabus</span>
-            <h2>Complete Self-Guided Curriculum</h2>
-            <p>Select a track below to inspect every module and real-world project brief.</p>
-          </div>
-
-          <div class="intern-tabs" role="tablist" aria-label="Internship Tracks">
-            <button type="button" class="intern-tab is-active" data-track-tab="web" role="tab" aria-selected="true">
-              Web &amp; App Development
-            </button>
-            <button type="button" class="intern-tab" data-track-tab="creative" role="tab" aria-selected="false">
-              Creative Studio &amp; 3D VFX
-            </button>
-            <button type="button" class="intern-tab" data-track-tab="automation" role="tab" aria-selected="false">
-              Business Automation &amp; CRM
-            </button>
-          </div>
-
-          <!-- Track 1: Web -->
-          <div class="intern-track-panel is-active" data-track-panel="web">
-            <div class="intern-curriculum-grid">
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Month 1 • Foundation</span>
-                <h3>Core Web &amp; Responsive UI</h3>
-                <ul>
-                  <li><strong>Week 1:</strong> Semantic HTML5, accessibility landmarks, and clean folder structure.</li>
-                  <li><strong>Week 2:</strong> Modern CSS3 (Flexbox, CSS Grid, variables, light/dark themes).</li>
-                  <li><strong>Week 3:</strong> Vanilla JavaScript DOM, interactive forms, and client-side validation.</li>
-                  <li><strong>Week 4:</strong> Git, GitHub Pages deployment, and mobile QA testing.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 1 Brief:</strong> Build a 3-page <em>Direct-Booking Boutique Hotel Website</em> with room gallery, rate cards, and booking enquiry form deployed live on GitHub Pages.
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 2–3 • Builder</span>
-                <h3>E-Commerce, APIs &amp; SEO</h3>
-                <ul>
-                  <li><strong>Month 2:</strong> Interactive UI components, JSON product catalogs, cart &amp; filter state.</li>
-                  <li><strong>Month 3:</strong> REST API integration, Core Web Vitals optimization, <code>sitemap.xml</code>, <code>robots.txt</code>, and OpenGraph SEO.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 2 Brief:</strong> <em>Mobile-First D2C Storefront</em> with variant selector &amp; cart drawer.<br />
-                  <strong>Project 3 Brief:</strong> <em>B2B Agency Landing Page Redesign</em> scoring 95+ on Lighthouse.
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 4–6 • Fellowship</span>
-                <h3>Full-Stack Architecture &amp; Capstone</h3>
-                <ul>
-                  <li><strong>Month 4:</strong> Backend fundamentals, authentication flows, and database schema design.</li>
-                  <li><strong>Month 5:</strong> Webhook integrations, admin dashboards, and automated email/CRM triggers.</li>
-                  <li><strong>Month 6:</strong> Production security, documentation, and live deployment walkthrough.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Capstone Brief:</strong> Build a deployed <em>Custom Client Portal &amp; Booking Web App</em> with clean README, architecture notes, and live demo video.
-                </div>
+            <div class="intern-filter-group">
+              <span class="intern-filter-label">2. Duration</span>
+              <div class="intern-tabs" role="tablist" aria-label="Duration Filter">
+                <button type="button" class="intern-tab is-active" data-duration-filter="all" aria-pressed="true">
+                  All Durations
+                </button>
+                <button type="button" class="intern-tab" data-duration-filter="1m" aria-pressed="false">
+                  1 Month (₹999)
+                </button>
+                <button type="button" class="intern-tab" data-duration-filter="3m" aria-pressed="false">
+                  3 Months (₹1,999)
+                </button>
+                <button type="button" class="intern-tab" data-duration-filter="6m" aria-pressed="false">
+                  6 Months (₹2,999)
+                </button>
               </div>
             </div>
           </div>
 
-          <!-- Track 2: Creative -->
-          <div class="intern-track-panel" data-track-panel="creative">
-            <div class="intern-curriculum-grid">
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Month 1 • Foundation</span>
-                <h3>Brand Identity &amp; Social Systems</h3>
-                <ul>
-                  <li><strong>Week 1:</strong> Visual hierarchy, spacing grids, and typography pairing.</li>
-                  <li><strong>Week 2:</strong> Color systems (dark/light contrast) and vector logo kits.</li>
-                  <li><strong>Week 3:</strong> Platform safe zones (LinkedIn, Instagram 4:5 &amp; 9:16, YouTube).</li>
-                  <li><strong>Week 4:</strong> Multi-slide educational carousel design &amp; export specs.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 1 Brief:</strong> Deliver a complete <em>Brand Identity Kit</em> (Dark/Light logo, LinkedIn &amp; IG banners, and a 6-slide 1080×1350 carousel).
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 2–3 • Builder</span>
-                <h3>High-Retention Video &amp; Motion</h3>
-                <ul>
-                  <li><strong>Month 2:</strong> 3-second scroll-stopper hooks, pacing cuts, B-roll layering, and synced kinetic captions.</li>
-                  <li><strong>Month 3:</strong> Sound design (SFX risers, pops, whooshes, BGM ducking) and branded logo outros.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 2 Brief:</strong> Edit <em>3 High-Retention 30s Reels</em> with captions &amp; SFX.<br />
-                  <strong>Project 3 Brief:</strong> Produce a <em>60s Animated Product Launch Video</em>.
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 4–6 • Fellowship</span>
-                <h3>3D VFX &amp; Full Campaign Capstone</h3>
-                <ul>
-                  <li><strong>Month 4:</strong> 3D product staging, camera sweeps, and studio lighting in Blender / AE.</li>
-                  <li><strong>Month 5:</strong> Volumetric glow, glassmorphism UI animations, and color grading.</li>
-                  <li><strong>Month 6:</strong> Packaging a cohesive multi-platform campaign for client handoff.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Capstone Brief:</strong> Deliver a <em>Full Studio Launch Campaign</em> (Brand Kit + 3D VFX Product Ad + 5-piece Instagram/LinkedIn content pack).
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Track 3: Automation -->
-          <div class="intern-track-panel" data-track-panel="automation">
-            <div class="intern-curriculum-grid">
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Month 1 • Foundation</span>
-                <h3>Webhooks &amp; Lead Capture Flows</h3>
-                <ul>
-                  <li><strong>Week 1:</strong> Anatomy of a zero-leak lead funnel (forms, sources, UTMs).</li>
-                  <li><strong>Week 2:</strong> JSON payloads, REST webhooks, and API keys basics.</li>
-                  <li><strong>Week 3:</strong> Connecting website forms to Google Sheets / Airtable &amp; instant email alerts.</li>
-                  <li><strong>Week 4:</strong> Testing, error handling, and writing clear workflow SOPs.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 1 Brief:</strong> Build a working <em>Zero-Missed-Leads Intake Pipeline</em> (Web Form → Instant Email Reply + Structured CRM Sheet Log) with demo video.
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 2–3 • Builder</span>
-                <h3>WhatsApp Bots &amp; CRM Pipelines</h3>
-                <ul>
-                  <li><strong>Month 2:</strong> Designing conversational WhatsApp intake flows (qualification, quick replies, calendar handoff).</li>
-                  <li><strong>Month 3:</strong> CRM pipeline stages, lead scoring tags, and Day 2 / Day 5 / Day 10 auto follow-ups.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Project 2 Brief:</strong> <em>WhatsApp Lead Qualification Bot Flow</em>.<br />
-                  <strong>Project 3 Brief:</strong> <em>3-Touch Automated Follow-Up Engine</em> with live test run.
-                </div>
-              </div>
-
-              <div class="intern-module-card">
-                <span class="intern-duration-pill">Months 4–6 • Fellowship</span>
-                <h3>End-to-End Agency Ops Capstone</h3>
-                <ul>
-                  <li><strong>Month 4:</strong> Multi-system orchestration (Web + WhatsApp + CRM + Task Board).</li>
-                  <li><strong>Month 5:</strong> Automated client onboarding folders, invoice triggers, and failure alerts.</li>
-                  <li><strong>Month 6:</strong> Architecture diagramming, security hygiene, and client handover SOP.</li>
-                </ul>
-                <div class="intern-project-box">
-                  <strong>Capstone Brief:</strong> Deliver a <em>Complete Business Automation Suite</em> with schematic diagram, live end-to-end screen recording, and handover guide.
-                </div>
-              </div>
-            </div>
-          </div>
+          <div id="unifiedProgramGrid" class="intern-pricing-grid"></div>
 
           <!-- Evaluation Rubric -->
           <div class="intern-rubric-box">
@@ -653,32 +463,237 @@
     <script src="./assets/app.js"></script>
     <script>
       (function () {
-        // 1. Track Curriculum Tabs
+        // 1. Unified Track + Duration + Price + Syllabus Renderer
+        var TRACKS = {
+          web: {
+            label: 'Web & App Development',
+            tiers: {
+              '1m': {
+                badge: '1 Month',
+                title: 'Foundation Training',
+                price: '₹999',
+                usd: '/ $15 USD',
+                planValue: '1 Month — Foundation Training (₹999 / $15)',
+                syllabus: [
+                  '<strong>Week 1:</strong> Semantic HTML5 &amp; clean folder structure',
+                  '<strong>Week 2:</strong> Modern CSS3 (Flexbox, Grid, Dark/Light themes)',
+                  '<strong>Week 3:</strong> Vanilla JS DOM &amp; form validation',
+                  '<strong>Week 4:</strong> Git, GitHub Pages deploy &amp; mobile QA'
+                ],
+                project: '<strong>Project 1:</strong> 3-page <em>Direct-Booking Boutique Hotel Website</em> deployed live on GitHub Pages.',
+                perks: ['Rubric evaluation &amp; Verified Certificate', 'Email &amp; form learner support']
+              },
+              '3m': {
+                badge: '3 Months',
+                featured: true,
+                title: 'Builder Certification',
+                price: '₹1,999',
+                usd: '/ $29 USD',
+                planValue: '3 Months — Builder Certification (₹1,999 / $29)',
+                syllabus: [
+                  '<strong>Month 1:</strong> Core HTML5, CSS3, JS &amp; GitHub Pages',
+                  '<strong>Month 2:</strong> JSON catalogs, cart &amp; interactive UI state',
+                  '<strong>Month 3:</strong> REST APIs, Core Web Vitals, <code>sitemap.xml</code> &amp; SEO'
+                ],
+                project: '<strong>Projects (3):</strong> Hotel Site + <em>Mobile-First D2C Storefront</em> + <em>B2B Landing Page Redesign</em> (95+ Lighthouse).',
+                perks: ['Written rubric feedback on all 3 projects', 'Verified Certificate + Letter of Recommendation (LoR)']
+              },
+              '6m': {
+                badge: '6 Months',
+                title: 'Studio Fellowship',
+                price: '₹2,999',
+                usd: '/ $39 USD',
+                planValue: '6 Months — Studio Fellowship (₹2,999 / $39)',
+                syllabus: [
+                  '<strong>Months 1–3:</strong> Full Builder Certification track',
+                  '<strong>Month 4:</strong> Backend fundamentals, auth &amp; database schemas',
+                  '<strong>Month 5:</strong> Webhooks, admin dashboards &amp; CRM triggers',
+                  '<strong>Month 6:</strong> Production security, docs &amp; live walkthrough'
+                ],
+                project: '<strong>Capstone:</strong> Deployed <em>Custom Client Portal &amp; Booking Web App</em> with README &amp; demo video.',
+                perks: ['GitHub / Portfolio audit + Detailed LoR', 'Priority consideration for paid AutomateFlows freelance or contractual work']
+              }
+            }
+          },
+          creative: {
+            label: 'Creative Studio & 3D VFX',
+            tiers: {
+              '1m': {
+                badge: '1 Month',
+                title: 'Foundation Training',
+                price: '₹999',
+                usd: '/ $15 USD',
+                planValue: '1 Month — Foundation Training (₹999 / $15)',
+                syllabus: [
+                  '<strong>Week 1:</strong> Visual hierarchy, grids &amp; typography pairing',
+                  '<strong>Week 2:</strong> Dark/light color systems &amp; vector logo kits',
+                  '<strong>Week 3:</strong> Social safe zones (LinkedIn, IG, YouTube)',
+                  '<strong>Week 4:</strong> Multi-slide carousel design &amp; export specs'
+                ],
+                project: '<strong>Project 1:</strong> Complete <em>Brand Identity Kit</em> (Dark/Light logo, social banners &amp; 6-slide carousel).',
+                perks: ['Rubric evaluation &amp; Verified Certificate', 'Email &amp; form learner support']
+              },
+              '3m': {
+                badge: '3 Months',
+                featured: true,
+                title: 'Builder Certification',
+                price: '₹1,999',
+                usd: '/ $29 USD',
+                planValue: '3 Months — Builder Certification (₹1,999 / $29)',
+                syllabus: [
+                  '<strong>Month 1:</strong> Brand Identity &amp; Social Systems',
+                  '<strong>Month 2:</strong> 3-sec hooks, pacing cuts, B-roll &amp; kinetic captions',
+                  '<strong>Month 3:</strong> Sound design (SFX, BGM ducking) &amp; motion outros'
+                ],
+                project: '<strong>Projects (3):</strong> Brand Kit + <em>3 High-Retention 30s Reels</em> + <em>60s Animated Product Launch Video</em>.',
+                perks: ['Written rubric feedback on all 3 projects', 'Verified Certificate + Letter of Recommendation (LoR)']
+              },
+              '6m': {
+                badge: '6 Months',
+                title: 'Studio Fellowship',
+                price: '₹2,999',
+                usd: '/ $39 USD',
+                planValue: '6 Months — Studio Fellowship (₹2,999 / $39)',
+                syllabus: [
+                  '<strong>Months 1–3:</strong> Full Builder Certification track',
+                  '<strong>Month 4:</strong> 3D product staging, camera sweeps &amp; lighting',
+                  '<strong>Month 5:</strong> Volumetric glow, UI motion &amp; color grading',
+                  '<strong>Month 6:</strong> Multi-platform campaign packaging'
+                ],
+                project: '<strong>Capstone:</strong> <em>Full Studio Launch Campaign</em> (Brand Kit + 3D VFX Product Ad + 5-piece social pack).',
+                perks: ['Portfolio audit + Detailed LoR', 'Priority consideration for paid AutomateFlows freelance or contractual work']
+              }
+            }
+          },
+          automation: {
+            label: 'Business Automation & CRM',
+            tiers: {
+              '1m': {
+                badge: '1 Month',
+                title: 'Foundation Training',
+                price: '₹999',
+                usd: '/ $15 USD',
+                planValue: '1 Month — Foundation Training (₹999 / $15)',
+                syllabus: [
+                  '<strong>Week 1:</strong> Zero-leak lead funnel &amp; UTM tracking',
+                  '<strong>Week 2:</strong> JSON payloads, REST webhooks &amp; API basics',
+                  '<strong>Week 3:</strong> Web forms to Sheets/Airtable + instant alerts',
+                  '<strong>Week 4:</strong> Testing, error handling &amp; workflow SOPs'
+                ],
+                project: '<strong>Project 1:</strong> Working <em>Zero-Missed-Leads Intake Pipeline</em> (Form → Email + CRM Log) with demo video.',
+                perks: ['Rubric evaluation &amp; Verified Certificate', 'Email &amp; form learner support']
+              },
+              '3m': {
+                badge: '3 Months',
+                featured: true,
+                title: 'Builder Certification',
+                price: '₹1,999',
+                usd: '/ $29 USD',
+                planValue: '3 Months — Builder Certification (₹1,999 / $29)',
+                syllabus: [
+                  '<strong>Month 1:</strong> Webhooks &amp; Lead Capture Flows',
+                  '<strong>Month 2:</strong> WhatsApp intake flows &amp; calendar handoff',
+                  '<strong>Month 3:</strong> CRM stages, tagging &amp; Day 2/5/10 auto follow-ups'
+                ],
+                project: '<strong>Projects (3):</strong> Intake Pipeline + <em>WhatsApp Qualification Bot</em> + <em>3-Touch Follow-Up Engine</em>.',
+                perks: ['Written rubric feedback on all 3 projects', 'Verified Certificate + Letter of Recommendation (LoR)']
+              },
+              '6m': {
+                badge: '6 Months',
+                title: 'Studio Fellowship',
+                price: '₹2,999',
+                usd: '/ $39 USD',
+                planValue: '6 Months — Studio Fellowship (₹2,999 / $39)',
+                syllabus: [
+                  '<strong>Months 1–3:</strong> Full Builder Certification track',
+                  '<strong>Month 4:</strong> Multi-system ops (Web + WhatsApp + CRM + Tasks)',
+                  '<strong>Month 5:</strong> Auto onboarding folders, invoices &amp; error alerts',
+                  '<strong>Month 6:</strong> Architecture diagrams &amp; client handover SOP'
+                ],
+                project: '<strong>Capstone:</strong> <em>Complete Business Automation Suite</em> with schematic diagram, live demo &amp; SOP.',
+                perks: ['GitHub / Portfolio audit + Detailed LoR', 'Priority consideration for paid AutomateFlows freelance or contractual work']
+              }
+            }
+          }
+        };
+
+        var activeTrack = 'web';
+        var activeDur = 'all';
+
+        function renderPrograms() {
+          var grid = document.getElementById('unifiedProgramGrid');
+          if (!grid) return;
+          var tData = TRACKS[activeTrack];
+          var durs = activeDur === 'all' ? ['1m', '3m', '6m'] : [activeDur];
+          grid.className = durs.length === 1 ? 'intern-pricing-grid is-single' : 'intern-pricing-grid';
+
+          grid.innerHTML = durs.map(function (dk) {
+            var tier = tData.tiers[dk];
+            var featuredCls = tier.featured ? ' intern-price-featured' : '';
+            var popBadge = tier.featured ? '<div class="intern-popular-badge">Most Popular</div>' : '';
+            var btnCls = tier.featured ? 'btn btn-primary' : 'btn btn-ghost';
+            var sylHtml = tier.syllabus.map(function (s) { return '<li>' + s + '</li>'; }).join('');
+            var perksHtml = tier.perks.map(function (pk) { return '<li>✓ ' + pk + '</li>'; }).join('');
+
+            return (
+              '<article class="intern-price-card' + featuredCls + '">' +
+                popBadge +
+                '<div>' +
+                  '<div class="intern-price-head">' +
+                    '<span class="intern-tier-tag">' + tier.badge + ' • ' + tData.label + '</span>' +
+                    '<h3>' + tier.title + '</h3>' +
+                    '<div class="intern-price">' + tier.price + ' <span>' + tier.usd + '</span></div>' +
+                  '</div>' +
+                  '<div class="intern-card-section-label">Syllabus</div>' +
+                  '<ul class="intern-syllabus-list">' + sylHtml + '</ul>' +
+                  '<div class="intern-project-box">' + tier.project + '</div>' +
+                  '<ul class="intern-feature-list" style="margin-top:16px;">' + perksHtml + '</ul>' +
+                '</div>' +
+                '<button type="button" class="' + btnCls + ' intern-select-plan" data-track="' + tData.label + '" data-plan="' + tier.planValue + '">' +
+                  'Join ' + tier.badge + ' Training →' +
+                '</button>' +
+              '</article>'
+            );
+          }).join('');
+
+          grid.querySelectorAll('.intern-select-plan').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var selDur = document.getElementById('internDuration');
+              var selTrack = document.getElementById('internTrack');
+              if (selDur) selDur.value = btn.getAttribute('data-plan');
+              if (selTrack) selTrack.value = btn.getAttribute('data-track');
+              var enrollTab = document.querySelector('[data-portal-tab="enroll"]');
+              if (enrollTab) enrollTab.click();
+              document.getElementById('portal').scrollIntoView({ behavior: 'smooth' });
+            });
+          });
+        }
+
         document.querySelectorAll('[data-track-tab]').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            var target = btn.getAttribute('data-track-tab');
+            activeTrack = btn.getAttribute('data-track-tab');
             document.querySelectorAll('[data-track-tab]').forEach(function (b) {
-              var active = b === btn;
-              b.classList.toggle('is-active', active);
-              b.setAttribute('aria-selected', active ? 'true' : 'false');
+              var a = b === btn;
+              b.classList.toggle('is-active', a);
+              b.setAttribute('aria-selected', a ? 'true' : 'false');
             });
-            document.querySelectorAll('[data-track-panel]').forEach(function (p) {
-              p.classList.toggle('is-active', p.getAttribute('data-track-panel') === target);
-            });
+            renderPrograms();
           });
         });
 
-        // 2. Plan Pre-selection
-        document.querySelectorAll('.intern-select-plan').forEach(function (btn) {
+        document.querySelectorAll('[data-duration-filter]').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            var plan = btn.getAttribute('data-plan');
-            var sel = document.getElementById('internDuration');
-            if (sel && plan) sel.value = plan;
-            var enrollTab = document.querySelector('[data-portal-tab="enroll"]');
-            if (enrollTab) enrollTab.click();
-            document.getElementById('portal').scrollIntoView({ behavior: 'smooth' });
+            activeDur = btn.getAttribute('data-duration-filter');
+            document.querySelectorAll('[data-duration-filter]').forEach(function (b) {
+              var a = b === btn;
+              b.classList.toggle('is-active', a);
+              b.setAttribute('aria-pressed', a ? 'true' : 'false');
+            });
+            renderPrograms();
           });
         });
+
+        renderPrograms();
 
         // 3. Certificate Registry & Verifier
         var CERTIFICATES = {
