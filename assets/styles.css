@@ -1630,6 +1630,63 @@ html[data-theme='light'] .trusted-section {
   align-items: stretch;
 }
 
+.intern-pricing-grid.is-single {
+  grid-template-columns: minmax(300px, 520px);
+  justify-content: center;
+}
+
+.intern-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.intern-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.intern-filter-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.intern-filter-bar .intern-tabs {
+  margin-bottom: 0;
+}
+
+.intern-card-section-label {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-light);
+  margin-bottom: 10px;
+}
+
+.intern-syllabus-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  line-height: 1.48;
+}
+
 .intern-price-card {
   display: flex;
   flex-direction: column;
